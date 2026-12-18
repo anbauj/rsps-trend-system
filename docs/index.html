@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RSPS Trend System: 12 indicators, 20 assets, 3 markets</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js" onload="renderMathInElement(document.body,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\(',right:'\\)',display:false}]})"></script>
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+<style>
+:root{--bg:#0f1419;--panel:#171d24;--line:#2a323c;--txt:#e6e9ed;--mut:#9aa4af;--blue:#257de0;--orange:#f47230;--green:#00b894;--gold:#f2a600;--red:#e5534b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:1120px;margin:0 auto;padding:30px 20px 80px}
+h1{font-size:2rem;line-height:1.2;margin:.2em 0}h2{margin-top:2.4em;border-bottom:1px solid var(--line);padding-bottom:.3em}
+.sub{color:var(--mut);font-size:1.03rem}a{color:#6fb1ff}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;margin:14px 0;overflow-x:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:800px){.two{grid-template-columns:1fr}}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px}.kpi b{display:block;font-size:1.45rem}.kpi span{color:var(--mut);font-size:.85rem}
+.callout{border-left:4px solid var(--gold);background:#1d1a10;padding:12px 16px;border-radius:6px;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:.9rem}td,th{padding:6px 8px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}td:first-child,th:first-child{text-align:left}
+tr.main td{background:#13243a;font-weight:600}tr.bench td{color:var(--mut)}
+.pill{display:inline-block;padding:3px 10px;border-radius:999px;font-weight:600;font-size:.9rem}
+.bar{display:inline-block;height:10px;border-radius:3px;vertical-align:middle}
+.note{color:var(--mut);font-size:.88rem}.plot{height:400px}
+</style>
+</head>
+<body><main>
+<p class="sub">Systematic trend following · crypto, global indices &amp; large caps · updated daily by GitHub Actions</p>
+<h1>A relative-strength portfolio with a 12-indicator trend filter</h1>
+<p class="sub">Twelve classic trend indicators vote on 20 assets across crypto, stock indices and large US companies. A regime gate decides how much risk each market may take, a head-to-head tournament ranks the assets, and the strongest four that are trending are held. Then every layer is tested on its own, against fair benchmarks, on data the design never saw.</p>
+<p class="note" id="stamp"></p>
+
+<h2>1 · Today</h2>
+<div class="grid" id="today"></div>
+<div class="panel"><table id="assets"></table>
+<p class="note">Trend score runs from −1 (all indicators down) to +1 (all up); an asset switches on above +0.2 and off below −0.2. RS = share of head-to-head matchups the asset currently wins. These are the outputs of a backtested rule set, shown for research; they are not investment advice.</p></div>
+<div class="panel"><div id="pVotes" class="plot" style="height:560px"></div></div>
+<div class="panel"><div id="pH2H" class="plot" style="height:600px"></div>
+<p class="note">Each cell is the trend of the price ratio row ÷ column, from four close-only trend votes. Green: the row asset is beating the column asset.</p></div>
+
+<h2>2 · Results, and why to be sceptical of the headline</h2>
+<div class="grid" id="kpis"></div>
+<div class="callout"><b>One year made most of the money.</b> <span id="c2021"></span></div>
+<div class="panel"><div id="pEq" class="plot" style="height:470px"></div></div>
+<div class="panel"><div id="pDD" class="plot" style="height:280px"></div></div>
+<div class="two"><div class="panel"><div id="pYear" class="plot"></div></div>
+<div class="panel"><b>Test period without 2021</b><table id="ex21"></table><p class="note">Removing the single best year is a crude but honest check on how much the result depends on one episode.</p></div></div>
+<div class="panel"><div id="pAlloc" class="plot" style="height:300px"></div></div>
+
+<h2>3 · Which layer does the work?</h2>
+<p>Each row changes one thing from the main design. Test period only (2018 onward), net of costs. Grey rows are benchmarks.</p>
+<div class="panel"><table id="abl"></table></div>
+<div class="panel"><div id="pScatter" class="plot" style="height:480px"></div></div>
+<ul>
+<li><b>The regime gate</b> is the most valuable layer: removing it costs Sharpe and adds about 13 points of drawdown.</li>
+<li><b>The RS ranking</b> concentrates into the strongest assets. It raises return a lot, and risk almost as much.</li>
+<li><b>Checking crypto daily</b> instead of weekly adds nothing measurable; checking everything daily is worse because of trading.</li>
+<li><b>Twelve indicators beat the 200-day average alone</b>, but a family-weighted score is no better than a plain average of the 12 votes.</li>
+</ul>
+
+<h2>4 · For stocks and indices, the value is crash protection</h2>
+<div class="panel"><table id="crash"></table><p class="note">Total return over each window. "No crypto" is the same system run on the 15 traditional assets only.</p></div>
+<p id="tradtxt"></p>
+
+<h2>5 · The indicators themselves</h2>
+<div class="two">
+<div class="panel"><div id="pCorr" class="plot" style="height:520px"></div><p class="note" id="neff"></p></div>
+<div class="panel"><div id="pPred" class="plot" style="height:520px"></div><p class="note">t-statistic of next-week return after an up vote minus after a down vote, 2018 onward. Above 2 is unlikely to be chance. The trend signal is strong in crypto and weak in equities at a one-week horizon.</p></div>
+</div>
+
+<h2>6 · Robustness</h2>
+<div class="panel" id="robust"></div>
+
+<h2>7 · How it works</h2>
+<div class="panel">
+<p><b>Votes.</b> Twelve indicators with textbook settings, never optimised: price vs 200-day average, 50/200 golden cross, 21/55 EMA cross, MACD above zero, Supertrend(10,3), DMI with ADX&gt;20, Aroon(25), Donchian(20) breakout, Ichimoku cloud, Parabolic SAR, 12-1 month momentum, 63-day regression slope. Each gives \(v_k\in\{-1,0,+1\}\).</p>
+<p><b>Score.</b> The votes fall into two correlated families (found by clustering, using pre-2018 data only):</p>
+$$S = \tfrac12\,\overline{v}_{\text{medium-term (9)}} + \tfrac12\,\overline{v}_{\text{long-term (3)}}$$
+<p><b>Regime gate.</b> Crypto may be held only while Bitcoin's trend is on; US stocks only while the S&amp;P 500's is. Indices and gold answer to their own trend.</p>
+<p><b>Relative strength.</b> For every pair \((A,B)\) the ratio \(A/B\) is scored with four trend votes; \(\text{RS}_A\) is the share of matchups \(A\) wins.</p>
+<p><b>Portfolio.</b> Every Friday, hold the top 4 by RS among assets that are trending and allowed, weighted by inverse 63-day volatility and capped at 40%; the rest earns the T-bill rate. Assets with volatility above 45% (back below 35%) are re-checked every day and can step out to cash between Fridays. Costs: 10 bp per trade for crypto, 5 bp for equities, plus 10 bp STT for NIFTY. Signals at the close of day \(t\) trade at the close of \(t+1\).</p>
+<p><b>Test design.</b> Everything was fixed using data before 2018. Results from 2018 onward are out of sample. The "top companies" are the ten largest US companies at the end of 2014, frozen, so the list does not pick today's winners.</p>
+</div>
+
+<h2>8 · Limitations</h2>
+<div class="panel"><ul>
+<li>Most of the profit comes from five cryptocurrencies, chiefly in 2021. Crypto has a short, regime-dependent history.</li>
+<li>The crypto list (BTC, ETH, SOL, BNB, XRP) is today's large coins, so it carries survivorship bias; coins that collapsed are missing.</li>
+<li>Yahoo Finance data; daily closes; no slippage beyond the flat cost; no taxes; no shorting.</li>
+<li>Nine years of out-of-sample data is short for a strategy that trades a few regimes a decade. The Sharpe advantage over equal-weight is not statistically certain.</li>
+</ul></div>
+<p class="note">Educational research, not investment advice. Code, tests and study PDF: <a href="https://github.com/anbauj/rsps-trend-system">github.com/anbauj/rsps-trend-system</a></p>
+</main>
+<script>
+const COL={"RSPS (main)":"#257de0","Traditional only (no crypto)":"#00b894","Equal-weight all 20":"#f47230","60/40":"#9aa4af","S&P 500":"#6b7682","Bitcoin":"#f2a600"};
+const L=(t,o={})=>Object.assign({title:{text:t,font:{size:14}},paper_bgcolor:"#171d24",plot_bgcolor:"#171d24",font:{color:"#e6e9ed",size:12},margin:{l:60,r:20,t:44,b:50},xaxis:{gridcolor:"#2a323c"},yaxis:{gridcolor:"#2a323c"},legend:{orientation:"h",y:-.15}},o);
+const cfg={displayModeBar:false,responsive:true};
+const p=(x,d=1)=>x==null?"—":(x*100).toFixed(d)+"%",f2=x=>x==null?"—":x.toFixed(2);
+const RG=[[0,"#c0392b"],[.5,"#2a323c"],[1,"#00b894"]];
+fetch("data.json").then(r=>r.json()).then(D=>{
+ document.getElementById("stamp").textContent=`Data to the close of ${D.as_of}. Page rebuilt ${D.generated}.`;
+ const on=x=>x>0.2?["ON","#00b894"]:x<-0.2?["OFF","#e5534b"]:["NEUTRAL","#f2a600"];
+ const held=D.assets.filter(a=>a.weight>0.001).sort((a,b)=>b.weight-a.weight);
+ const [bt,bc]=on(D.regime.BTC),[st,sc]=on(D.regime.SPX);
+ document.getElementById("today").innerHTML=[
+  ["Crypto regime (Bitcoin trend)",`<span class="pill" style="background:${bc}">${bt}</span> score ${f2(D.regime.BTC)}`],
+  ["US stock regime (S&P 500 trend)",`<span class="pill" style="background:${sc}">${st}</span> score ${f2(D.regime.SPX)}`],
+  ["Model holdings",held.length?held.map(a=>`${a.symbol} ${p(a.weight,0)}`).join(" · "):"none"],
+  ["In cash",p(Math.max(0,1-held.reduce((s,a)=>s+a.weight,0)),0)]].map(([l,v])=>`<div class="kpi"><span>${l}</span><b style="font-size:1.1rem">${v}</b></div>`).join("");
+ const A=[...D.assets].sort((a,b)=>(b.score??-9)-(a.score??-9));
+ document.getElementById("assets").innerHTML="<tr><th>Asset</th><th>Market</th><th>Trend score</th><th></th><th>RS</th><th>Checked</th><th>Volatility</th><th>Weight</th></tr>"+A.map(a=>{
+  const w=Math.abs(a.score??0)*60,c=(a.score??0)>=0?"#00b894":"#e5534b";
+  return `<tr><td><b>${a.symbol}</b></td><td>${a.market}</td><td>${f2(a.score)}</td><td style="text-align:left"><span class="bar" style="width:${w}px;background:${c}"></span></td><td>${p(a.rs,0)}</td><td>${a.schedule}</td><td>${p(a.vol,0)}</td><td>${a.weight>0.001?p(a.weight,0):""}</td></tr>`}).join("");
+ const names=D.indicator_names, syms=A.map(a=>a.symbol);
+ Plotly.newPlot("pVotes",[{type:"heatmap",z:A.map(a=>names.map(n=>a.votes[n])),x:names,y:syms,colorscale:RG,zmin:-1,zmax:1,showscale:false,text:A.map(a=>names.map(n=>a.votes[n]==null?"":(a.votes[n]>0?"+":a.votes[n]<0?"−":"0"))),texttemplate:"%{text}",hovertemplate:"%{y} · %{x}: %{z}<extra></extra>"}],L("Today's 12 votes per asset",{margin:{l:70,r:10,t:44,b:120},yaxis:{autorange:"reversed"}}),cfg);
+ const H=D.h2h;Plotly.newPlot("pH2H",[{type:"heatmap",z:H.z,x:H.syms,y:H.syms,colorscale:RG,zmin:-1,zmax:1,colorbar:{title:"row vs col"},hovertemplate:"%{y} ÷ %{x}: %{z:.2f}<extra></extra>"}],L("Head-to-head relative strength today",{yaxis:{autorange:"reversed"},margin:{l:70,r:10,t:44,b:70}}),cfg);
+ // results
+ const T=D.tables.test,m=T["RSPS (main)"],ew=T["Equal-weight all 20 (monthly)"],sp=T["S&P 500 buy & hold"];
+ document.getElementById("kpis").innerHTML=[["CAGR 2018 onward",p(m.cagr),"#257de0"],["Sharpe",f2(m.sharpe),"#257de0"],["Max drawdown",p(m.max_dd),"#f2a600"],["Equal-weight all 20: CAGR / Sharpe",p(ew.cagr)+" / "+f2(ew.sharpe),"#f47230"]].map(([l,v,c])=>`<div class="kpi"><span>${l}</span><b style="color:${c}">${v}</b></div>`).join("");
+ const y21=D.yearly["RSPS (main)"]["2021"],e=D.ex2021;
+ document.getElementById("c2021").textContent=`In 2021 the strategy returned ${p(y21,0)}, riding the altcoin bull run. Without that year the 2018+ result falls to ${p(e["RSPS (main)"].cagr)} a year at a Sharpe of ${f2(e["RSPS (main)"].sharpe)}. That still beats equal-weight (${p(e["Equal-weight all 20"].cagr)}, ${f2(e["Equal-weight all 20"].sharpe)}) and the S&P 500 (${p(e["S&P 500"].cagr)}, ${f2(e["S&P 500"].sharpe)}), but it is a very different number.`;
+ const ks=Object.keys(D.curves);
+ Plotly.newPlot("pEq",ks.map(k=>({x:D.weeks,y:D.curves[k],name:k,line:{color:COL[k],width:k==="RSPS (main)"?3:1.5},visible:k==="Bitcoin"?"legendonly":true})),L("Growth of $1, net of costs (log scale; dotted line = start of test period)",{yaxis:{type:"log",gridcolor:"#2a323c"},shapes:[{type:"line",x0:D.split,x1:D.split,yref:"paper",y0:0,y1:1,line:{dash:"dot",color:"#9aa4af"}}]}),cfg);
+ Plotly.newPlot("pDD",ks.filter(k=>k!=="Bitcoin").map(k=>({x:D.weeks,y:D.drawdowns[k].map(v=>v==null?null:v*100),name:k,line:{color:COL[k],width:1.3},showlegend:false})),L("Drawdown from peak (%)"),cfg);
+ const yrs=Object.keys(D.yearly["RSPS (main)"]);
+ Plotly.newPlot("pYear",["RSPS (main)","Equal-weight all 20","S&P 500"].map(k=>({type:"bar",x:yrs,y:yrs.map(y=>(D.yearly[k][y]??null)*100),name:k,marker:{color:COL[k]}})),L("Calendar-year returns (%) — note 2021",{yaxis:{title:"%",gridcolor:"#2a323c"},barmode:"group"}),cfg);
+ document.getElementById("ex21").innerHTML="<tr><th></th><th>CAGR</th><th>Sharpe</th><th>Max DD</th></tr>"+Object.entries(e).map(([k,v])=>`<tr><td>${k}</td><td>${p(v.cagr)}</td><td>${f2(v.sharpe)}</td><td>${p(v.max_dd)}</td></tr>`).join("");
+ const al=D.alloc,ac={"Crypto":"#f47230","Indices & gold":"#257de0","Stocks":"#00b894"};
+ Plotly.newPlot("pAlloc",["Crypto","Indices & gold","Stocks"].map(k=>({x:al.months,y:al[k].map(v=>v*100),name:k,stackgroup:"a",line:{width:0},fillcolor:ac[k]})),L("Where the strategy was invested (% of portfolio, monthly average; the gap to 100% is cash)",{yaxis:{range:[0,100],gridcolor:"#2a323c"}}),cfg);
+ // ablation
+ const bench=["Equal-weight all 20 (monthly)","Equal-weight traditional 15","60/40 S&P 500 / Treasuries","S&P 500 buy & hold","Bitcoin buy & hold"];
+ document.getElementById("abl").innerHTML="<tr><th>Variant</th><th>CAGR</th><th>Vol</th><th>Sharpe</th><th>Max DD</th><th>Worst month</th><th>Turnover / yr</th></tr>"+Object.entries(T).map(([k,v])=>`<tr class="${k==="RSPS (main)"?"main":bench.includes(k)?"bench":""}"><td>${k}</td><td>${p(v.cagr)}</td><td>${p(v.vol,0)}</td><td>${f2(v.sharpe)}</td><td>${p(v.max_dd)}</td><td>${p(v.worst_month)}</td><td>${v.turnover_per_yr==null?"":v.turnover_per_yr.toFixed(0)+"×"}</td></tr>`).join("");
+ const E=Object.entries(T);
+ Plotly.newPlot("pScatter",[{x:E.map(([k,v])=>v.max_dd*100),y:E.map(([k,v])=>v.sharpe),text:E.map(([k])=>k),mode:"markers+text",textposition:"top center",textfont:{size:10},marker:{size:E.map(([k])=>k==="RSPS (main)"?16:9),color:E.map(([k])=>k==="RSPS (main)"?"#257de0":bench.includes(k)?"#9aa4af":"#f2a600")},hovertemplate:"%{text}<br>max DD %{x:.1f}%<br>Sharpe %{y:.2f}<extra></extra>"}],L("Sharpe vs max drawdown, 2018 onward (gold = variants, grey = benchmarks)",{xaxis:{title:"max drawdown %",gridcolor:"#2a323c"},yaxis:{title:"Sharpe",gridcolor:"#2a323c"}}),cfg);
+ // crash
+ const C=D.crash,cc=Object.keys(Object.values(C)[0]);
+ document.getElementById("crash").innerHTML="<tr><th>Window</th>"+cc.map(c=>`<th>${c.replace(" (monthly)","")}</th>`).join("")+"</tr>"+Object.entries(C).map(([w,r])=>"<tr><td>"+w+"</td>"+cc.map(c=>`<td style="color:${r[c]<-0.15?"#e5534b":r[c]>-0.05?"#00b894":"inherit"}">${p(r[c])}</td>`).join("")+"</tr>").join("");
+ const tr=T["Traditional only (no crypto)"],et=T["Equal-weight traditional 15"];
+ document.getElementById("tradtxt").textContent=`Without crypto, the system does not beat simply holding all 15 traditional assets on a risk-adjusted basis (Sharpe ${f2(tr.sharpe)} vs ${f2(et.sharpe)}, CAGR ${p(tr.cagr)} vs ${p(et.cagr)}). What it does is lose far less in crashes: max drawdown ${p(tr.max_dd)} vs ${p(et.max_dd)}. That is the classic, well-documented role of trend filters in equities.`;
+ // indicators
+ const s1=D.stage1,cn=Object.keys(s1.corr);
+ Plotly.newPlot("pCorr",[{type:"heatmap",z:cn.map(a=>cn.map(b=>s1.corr[a][b])),x:cn,y:cn,colorscale:"Blues",zmin:0,zmax:1,texttemplate:"%{z:.2f}",textfont:{size:9},showscale:false}],L("How alike are the 12 votes?",{yaxis:{autorange:"reversed",tickfont:{size:10}},xaxis:{tickangle:-50,tickfont:{size:10}},margin:{l:120,r:10,t:44,b:130}}),cfg);
+ document.getElementById("neff").textContent=`Effective number of independent indicators: ${s1.n_eff.toFixed(1)} of 12. Many indicators are variations of the same idea.`;
+ const sp2=s1.spread_post,inds=[...new Set(sp2.map(r=>r.indicator))];
+ Plotly.newPlot("pPred",["crypto","index","stock"].map((mk,i)=>({type:"bar",orientation:"h",name:mk,y:inds.map(n=>n==="score"?"COMPOSITE":n),x:inds.map(n=>(sp2.find(r=>r.market===mk&&r.indicator===n)||{}).t),marker:{color:["#f47230","#257de0","#00b894"][i]}})),L("Do the votes predict next week? (t-stat, 2018+)",{barmode:"group",margin:{l:120,r:10,t:44,b:50},yaxis:{autorange:"reversed"},shapes:[{type:"line",x0:2,x1:2,yref:"paper",y0:0,y1:1,line:{dash:"dot",color:"#9aa4af"}}]}),cfg);
+ // robustness
+ const b=D.bootstrap,ds=D.dsr;
+ document.getElementById("robust").innerHTML=`<p><b>Deflated Sharpe ratio:</b> ${(ds.dsr*100).toFixed(1)}% probability that the true Sharpe is above zero after accounting for ${ds.n_trials} variants tried (Bailey &amp; López de Prado, 2014).</p><table><tr><th>Sharpe difference, 2018+ (block bootstrap)</th><th>Estimate</th><th>95% interval</th><th>P(≤ 0)</th></tr>`+Object.entries(b).map(([k,v])=>`<tr><td>${k.startsWith("vs")?"Main "+k:k.replace("traditional-only","Main, traditional only,")}</td><td>${v.diff>=0?"+":""}${f2(v.diff)}</td><td>[${f2(v.lo)}, ${f2(v.hi)}]</td><td>${p(v.p_le_0)}</td></tr>`).join("")+`</table><p class="note">Only the comparison with the 200-day-only score has an interval that excludes zero. Against equal-weighting all 20 assets, the advantage is likely but not certain over these nine years.</p>`;
+});
+</script>
+</body></html>
