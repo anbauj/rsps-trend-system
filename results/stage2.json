@@ -10,7 +10,7 @@
     "max_dd": -0.3898,
     "calmar": 0.9918,
     "worst_month": -0.2359,
-    "total": 182.8386,
+    "total": 182.8391,
     "turnover_per_yr": 25.6276,
     "invested": 0.8645
    },
@@ -22,7 +22,7 @@
     "max_dd": -0.4535,
     "calmar": 0.8509,
     "worst_month": -0.1309,
-    "total": 181.3797,
+    "total": 181.3802,
     "turnover_per_yr": 27.1748,
     "invested": 0.8527
    },
@@ -34,7 +34,7 @@
     "max_dd": -0.4786,
     "calmar": 0.7554,
     "worst_month": -0.3472,
-    "total": 136.466,
+    "total": 136.4664,
     "turnover_per_yr": 26.8397,
     "invested": 0.8755
    },
@@ -46,32 +46,32 @@
     "max_dd": -0.4786,
     "calmar": 0.7262,
     "worst_month": -0.3472,
-    "total": 115.6258,
+    "total": 115.6262,
     "turnover_per_yr": 27.4111,
     "invested": 0.8727
    },
    "No regime gate": {
-    "cagr": 0.3462,
-    "vol": 0.3273,
-    "sharpe": 1.0251,
-    "sortino": 1.5365,
+    "cagr": 0.3452,
+    "vol": 0.3272,
+    "sharpe": 1.0232,
+    "sortino": 1.5335,
     "max_dd": -0.5197,
-    "calmar": 0.6662,
+    "calmar": 0.6643,
     "worst_month": -0.2774,
-    "total": 113.7479,
-    "turnover_per_yr": 27.3158,
-    "invested": 0.9469
+    "total": 112.4393,
+    "turnover_per_yr": 27.315,
+    "invested": 0.9461
    },
    "No RS ranking (all trending)": {
     "cagr": 0.1705,
     "vol": 0.1304,
-    "sharpe": 1.1524,
-    "sortino": 1.713,
+    "sharpe": 1.1528,
+    "sortino": 1.7135,
     "max_dd": -0.2031,
-    "calmar": 0.8394,
+    "calmar": 0.8396,
     "worst_month": -0.0866,
-    "total": 11.3188,
-    "turnover_per_yr": 17.1563,
+    "total": 11.3257,
+    "turnover_per_yr": 17.1722,
     "invested": 0.8857
    },
    "All weekly": {
@@ -82,7 +82,7 @@
     "max_dd": -0.3838,
     "calmar": 0.9995,
     "worst_month": -0.2289,
-    "total": 176.6614,
+    "total": 176.6618,
     "turnover_per_yr": 25.2611,
     "invested": 0.8682
    },
@@ -94,7 +94,7 @@
     "max_dd": -0.3896,
     "calmar": 0.8056,
     "worst_month": -0.2362,
-    "total": 76.8843,
+    "total": 76.8845,
     "turnover_per_yr": 67.0701,
     "invested": 0.7466
    },
@@ -106,7 +106,7 @@
     "max_dd": -0.3833,
     "calmar": 1.3313,
     "worst_month": -0.278,
-    "total": 717.6532,
+    "total": 717.6531,
     "turnover_per_yr": 24.9986,
     "invested": 0.7723
    },
@@ -118,7 +118,7 @@
     "max_dd": -0.256,
     "calmar": 1.0035,
     "worst_month": -0.1149,
-    "total": 37.3851,
+    "total": 37.3852,
     "turnover_per_yr": 24.9092,
     "invested": 0.8619
    },
@@ -130,7 +130,7 @@
     "max_dd": -0.3898,
     "calmar": 0.9684,
     "worst_month": -0.2359,
-    "total": 164.4768,
+    "total": 164.4772,
     "turnover_per_yr": 27.1149,
     "invested": 0.8703
    },
@@ -142,7 +142,7 @@
     "max_dd": -0.4956,
     "calmar": 0.6665,
     "worst_month": -0.2774,
-    "total": 93.98,
+    "total": 93.9804,
     "turnover_per_yr": 25.3683,
     "invested": 0.8676
    },
@@ -154,7 +154,7 @@
     "max_dd": -0.3958,
     "calmar": 0.8638,
     "worst_month": -0.2401,
-    "total": 107.9937,
+    "total": 107.994,
     "turnover_per_yr": 25.6276,
     "invested": 0.8645
    },
@@ -305,15 +305,15 @@
     "invested": 0.9181
    },
    "No RS ranking (all trending)": {
-    "cagr": 0.1061,
+    "cagr": 0.1063,
     "vol": 0.1148,
-    "sharpe": 0.9178,
-    "sortino": 1.3087,
+    "sharpe": 0.9194,
+    "sortino": 1.3107,
     "max_dd": -0.2031,
-    "calmar": 0.5224,
+    "calmar": 0.5233,
     "worst_month": -0.0778,
-    "total": 1.024,
-    "turnover_per_yr": 15.0678,
+    "total": 1.0263,
+    "turnover_per_yr": 15.0782,
     "invested": 0.9322
    },
    "All weekly": {
@@ -420,7 +420,7 @@
     "max_dd": -0.1233,
     "calmar": 0.7167,
     "worst_month": -0.0779,
-    "total": 0.808,
+    "total": 0.8081,
     "turnover_per_yr": 22.6679,
     "invested": 0.8475
    },
@@ -494,7 +494,7 @@
     "max_dd": -0.3898,
     "calmar": 1.5738,
     "worst_month": -0.2359,
-    "total": 71.6066,
+    "total": 71.6067,
     "turnover_per_yr": 27.2662,
     "invested": 0.857
    },
@@ -506,7 +506,7 @@
     "max_dd": -0.4535,
     "calmar": 1.4462,
     "worst_month": -0.1309,
-    "total": 90.6266,
+    "total": 90.6267,
     "turnover_per_yr": 29.943,
     "invested": 0.8571
    },
@@ -518,7 +518,7 @@
     "max_dd": -0.4786,
     "calmar": 1.128,
     "worst_month": -0.3472,
-    "total": 46.8171,
+    "total": 46.8172,
     "turnover_per_yr": 29.102,
     "invested": 0.8712
    },
@@ -530,32 +530,32 @@
     "max_dd": -0.4786,
     "calmar": 1.0938,
     "worst_month": -0.3472,
-    "total": 42.4542,
+    "total": 42.4543,
     "turnover_per_yr": 29.3517,
     "invested": 0.8711
    },
    "No regime gate": {
-    "cagr": 0.5098,
-    "vol": 0.4205,
-    "sharpe": 1.129,
-    "sortino": 1.6935,
+    "cagr": 0.5079,
+    "vol": 0.4203,
+    "sharpe": 1.1263,
+    "sortino": 1.6893,
     "max_dd": -0.5197,
-    "calmar": 0.981,
+    "calmar": 0.9772,
     "worst_month": -0.2774,
-    "total": 39.0688,
-    "turnover_per_yr": 29.5375,
-    "invested": 0.9659
+    "total": 38.6118,
+    "turnover_per_yr": 29.5361,
+    "invested": 0.9646
    },
    "No RS ranking (all trending)": {
-    "cagr": 0.2234,
+    "cagr": 0.2233,
     "vol": 0.1414,
-    "sharpe": 1.3109,
-    "sortino": 1.9936,
+    "sharpe": 1.3105,
+    "sortino": 1.9931,
     "max_dd": -0.2011,
-    "calmar": 1.1105,
+    "calmar": 1.1101,
     "worst_month": -0.0866,
-    "total": 5.0863,
-    "turnover_per_yr": 18.7917,
+    "total": 5.0829,
+    "turnover_per_yr": 18.812,
     "invested": 0.8549
    },
    "All weekly": {
@@ -590,7 +590,7 @@
     "max_dd": -0.3833,
     "calmar": 1.7767,
     "worst_month": -0.278,
-    "total": 103.8794,
+    "total": 103.8793,
     "turnover_per_yr": 27.485,
     "invested": 0.7589
    },
@@ -626,7 +626,7 @@
     "max_dd": -0.4956,
     "calmar": 1.0291,
     "worst_month": -0.2774,
-    "total": 39.1349,
+    "total": 39.135,
     "turnover_per_yr": 27.3779,
     "invested": 0.8675
    },
@@ -638,7 +638,7 @@
     "max_dd": -0.3958,
     "calmar": 1.4042,
     "worst_month": -0.2401,
-    "total": 51.4072,
+    "total": 51.4073,
     "turnover_per_yr": 27.2662,
     "invested": 0.857
    },
@@ -776,34 +776,34 @@
   }
  },
  "deflated_sharpe": {
-  "sr_period": 0.07149718378675946,
-  "sr0_period": 0.017587928337657748,
+  "sr_period": 0.07149719545043724,
+  "sr0_period": 0.017597881617179376,
   "n_trials": 15,
-  "dsr": 0.998546022848734
+  "dsr": 0.998543416646147
  },
  "bootstrap": {
   "vs equal-weight all 20": {
-   "diff": 0.27628682128189674,
-   "lo": -0.35540361610427607,
-   "hi": 0.8407533199162984,
+   "diff": 0.27628705888455474,
+   "lo": -0.3554031029059638,
+   "hi": 0.8407536365552062,
    "p_le_0": 0.1975
   },
   "vs 200-day-only score": {
-   "diff": 0.14743226435564272,
-   "lo": 0.009763376582122354,
-   "hi": 0.29772529507876583,
+   "diff": 0.14743215972220147,
+   "lo": 0.00976331267661891,
+   "hi": 0.2977250561411777,
    "p_le_0": 0.02
   },
   "vs equal 12 votes": {
-   "diff": -0.09776089769079199,
-   "lo": -0.47246162123209146,
-   "hi": 0.21187510609460794,
+   "diff": -0.09776078047426573,
+   "lo": -0.47246150156762834,
+   "hi": 0.21187477142317346,
    "p_le_0": 0.668
   },
   "traditional-only vs EW traditional": {
-   "diff": -0.23004466403885748,
-   "lo": -0.8096559497947783,
-   "hi": 0.26289648996700943,
+   "diff": -0.23004405634351288,
+   "lo": -0.809656242191395,
+   "hi": 0.2628967998657566,
    "p_le_0": 0.836
   }
  },
