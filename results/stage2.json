@@ -10,7 +10,7 @@
     "max_dd": -0.3898,
     "calmar": 0.9917,
     "worst_month": -0.2359,
-    "total": 182.8876,
+    "total": 182.8874,
     "turnover_per_yr": 25.6232,
     "invested": 0.8644
    },
@@ -22,7 +22,7 @@
     "max_dd": -0.4535,
     "calmar": 0.8508,
     "worst_month": -0.1309,
-    "total": 181.4284,
+    "total": 181.4283,
     "turnover_per_yr": 27.1702,
     "invested": 0.8526
    },
@@ -34,7 +34,7 @@
     "max_dd": -0.4786,
     "calmar": 0.7553,
     "worst_month": -0.3472,
-    "total": 136.5025,
+    "total": 136.5026,
     "turnover_per_yr": 26.8351,
     "invested": 0.8754
    },
@@ -58,20 +58,20 @@
     "max_dd": -0.5197,
     "calmar": 0.6661,
     "worst_month": -0.2774,
-    "total": 113.8069,
+    "total": 113.8066,
     "turnover_per_yr": 27.3116,
     "invested": 0.9461
    },
    "No RS ranking (all trending)": {
-    "cagr": 0.1699,
+    "cagr": 0.1698,
     "vol": 0.1304,
-    "sharpe": 1.1491,
-    "sortino": 1.7077,
+    "sharpe": 1.1483,
+    "sortino": 1.7066,
     "max_dd": -0.2031,
-    "calmar": 0.8368,
+    "calmar": 0.8362,
     "worst_month": -0.0866,
-    "total": 11.2355,
-    "turnover_per_yr": 17.1617,
+    "total": 11.2147,
+    "turnover_per_yr": 17.1685,
     "invested": 0.8856
    },
    "All weekly": {
@@ -82,8 +82,8 @@
     "max_dd": -0.3838,
     "calmar": 0.9994,
     "worst_month": -0.2289,
-    "total": 176.7088,
-    "turnover_per_yr": 25.2568,
+    "total": 176.7085,
+    "turnover_per_yr": 25.2569,
     "invested": 0.8681
    },
    "All daily": {
@@ -94,7 +94,7 @@
     "max_dd": -0.3896,
     "calmar": 0.8055,
     "worst_month": -0.2362,
-    "total": 76.9049,
+    "total": 76.9048,
     "turnover_per_yr": 67.0587,
     "invested": 0.7466
    },
@@ -106,7 +106,7 @@
     "max_dd": -0.3833,
     "calmar": 1.3311,
     "worst_month": -0.278,
-    "total": 717.8437,
+    "total": 717.8432,
     "turnover_per_yr": 24.9943,
     "invested": 0.7723
    },
@@ -130,7 +130,7 @@
     "max_dd": -0.3898,
     "calmar": 0.9683,
     "worst_month": -0.2359,
-    "total": 164.5208,
+    "total": 164.5209,
     "turnover_per_yr": 27.1103,
     "invested": 0.8702
    },
@@ -142,7 +142,7 @@
     "max_dd": -0.4956,
     "calmar": 0.6683,
     "worst_month": -0.2774,
-    "total": 95.0974,
+    "total": 95.0973,
     "turnover_per_yr": 25.3914,
     "invested": 0.8676
    },
@@ -154,7 +154,7 @@
     "max_dd": -0.3958,
     "calmar": 0.8637,
     "worst_month": -0.2401,
-    "total": 108.0225,
+    "total": 108.0224,
     "turnover_per_yr": 25.6232,
     "invested": 0.8644
    },
@@ -183,14 +183,14 @@
     "invested": 0.8402
    },
    "Equal-weight all 20 (monthly)": {
-    "cagr": 0.2831,
-    "vol": 0.2093,
-    "sharpe": 1.221,
-    "sortino": 1.8017,
+    "cagr": 0.2835,
+    "vol": 0.2094,
+    "sharpe": 1.2227,
+    "sortino": 1.8043,
     "max_dd": -0.3694,
-    "calmar": 0.7662,
+    "calmar": 0.7675,
     "worst_month": -0.1673,
-    "total": 52.367,
+    "total": 52.685,
     "turnover_per_yr": NaN,
     "invested": NaN
    },
@@ -231,14 +231,14 @@
     "invested": NaN
    },
    "Bitcoin buy & hold": {
-    "cagr": 0.4539,
+    "cagr": 0.4563,
     "vol": 0.6605,
-    "sharpe": 0.8689,
-    "sortino": 1.2714,
+    "sharpe": 0.8715,
+    "sortino": 1.2752,
     "max_dd": -0.834,
-    "calmar": 0.5442,
+    "calmar": 0.5471,
     "worst_month": -0.3777,
-    "total": 96.899,
+    "total": 98.9331,
     "turnover_per_yr": NaN,
     "invested": NaN
    }
@@ -262,7 +262,7 @@
     "sharpe": 0.8181,
     "sortino": 1.1824,
     "max_dd": -0.1521,
-    "calmar": 0.6801,
+    "calmar": 0.68,
     "worst_month": -0.1107,
     "total": 0.9905,
     "turnover_per_yr": 23.6389,
@@ -305,15 +305,15 @@
     "invested": 0.9181
    },
    "No RS ranking (all trending)": {
-    "cagr": 0.105,
+    "cagr": 0.1048,
     "vol": 0.1148,
-    "sharpe": 0.9094,
-    "sortino": 1.2959,
+    "sharpe": 0.9078,
+    "sortino": 1.2939,
     "max_dd": -0.2031,
-    "calmar": 0.5169,
+    "calmar": 0.516,
     "worst_month": -0.0778,
-    "total": 1.0098,
-    "turnover_per_yr": 15.0868,
+    "total": 1.0075,
+    "turnover_per_yr": 15.0764,
     "invested": 0.9322
    },
    "All weekly": {
@@ -382,7 +382,7 @@
     "sharpe": 1.0032,
     "sortino": 1.4593,
     "max_dd": -0.1451,
-    "calmar": 0.9035,
+    "calmar": 0.9034,
     "worst_month": -0.0903,
     "total": 1.3665,
     "turnover_per_yr": 22.8038,
@@ -421,7 +421,7 @@
     "calmar": 0.7167,
     "worst_month": -0.0779,
     "total": 0.8081,
-    "turnover_per_yr": 22.6678,
+    "turnover_per_yr": 22.6679,
     "invested": 0.8475
    },
    "Equal-weight all 20 (monthly)": {
@@ -530,8 +530,8 @@
     "max_dd": -0.4786,
     "calmar": 1.0935,
     "worst_month": -0.3472,
-    "total": 42.4657,
-    "turnover_per_yr": 29.3428,
+    "total": 42.4658,
+    "turnover_per_yr": 29.3429,
     "invested": 0.8709
    },
    "No regime gate": {
@@ -548,14 +548,14 @@
    },
    "No RS ranking (all trending)": {
     "cagr": 0.2233,
-    "vol": 0.1414,
-    "sharpe": 1.3108,
-    "sortino": 1.9935,
+    "vol": 0.1413,
+    "sharpe": 1.3104,
+    "sortino": 1.993,
     "max_dd": -0.2011,
-    "calmar": 1.1103,
+    "calmar": 1.1099,
     "worst_month": -0.0866,
-    "total": 5.0879,
-    "turnover_per_yr": 18.7861,
+    "total": 5.0845,
+    "turnover_per_yr": 18.8063,
     "invested": 0.8548
    },
    "All weekly": {
@@ -566,7 +566,7 @@
     "max_dd": -0.3838,
     "calmar": 1.5765,
     "worst_month": -0.2289,
-    "total": 68.4018,
+    "total": 68.4017,
     "turnover_per_yr": 26.6048,
     "invested": 0.863
    },
@@ -667,14 +667,14 @@
     "invested": 0.8354
    },
    "Equal-weight all 20 (monthly)": {
-    "cagr": 0.3075,
-    "vol": 0.2494,
-    "sharpe": 1.095,
-    "sortino": 1.5791,
+    "cagr": 0.3084,
+    "vol": 0.2495,
+    "sharpe": 1.0975,
+    "sortino": 1.583,
     "max_dd": -0.3694,
-    "calmar": 0.8324,
+    "calmar": 0.8347,
     "worst_month": -0.1673,
-    "total": 10.0526,
+    "total": 10.1184,
     "turnover_per_yr": NaN,
     "invested": NaN
    },
@@ -715,14 +715,14 @@
     "invested": NaN
    },
    "Bitcoin buy & hold": {
-    "cagr": 0.1371,
+    "cagr": 0.1397,
     "vol": 0.6333,
-    "sharpe": 0.482,
-    "sortino": 0.6923,
+    "sharpe": 0.4857,
+    "sortino": 0.6975,
     "max_dd": -0.8153,
-    "calmar": 0.1682,
+    "calmar": 0.1714,
     "worst_month": -0.3777,
-    "total": 2.1627,
+    "total": 2.2284,
     "turnover_per_yr": NaN,
     "invested": NaN
    }
@@ -776,34 +776,34 @@
   }
  },
  "deflated_sharpe": {
-  "sr_period": 0.0714884863717252,
-  "sr0_period": 0.017572970302466656,
+  "sr_period": 0.07148848561518983,
+  "sr0_period": 0.017572176650628584,
   "n_trials": 15,
-  "dsr": 0.998549816626516
+  "dsr": 0.9985500239444697
  },
  "bootstrap": {
   "vs equal-weight all 20": {
-   "diff": 0.27151040547797933,
-   "lo": -0.3668805095765964,
-   "hi": 0.8329869706739359,
-   "p_le_0": 0.204
+   "diff": 0.2689705319179221,
+   "lo": -0.37168488595916405,
+   "hi": 0.8304662231995329,
+   "p_le_0": 0.206
   },
   "vs 200-day-only score": {
-   "diff": 0.14740956554611762,
-   "lo": 0.012318487494656784,
-   "hi": 0.2909180279082624,
+   "diff": 0.14740945262864047,
+   "lo": 0.012318366518978425,
+   "hi": 0.2909177958592265,
    "p_le_0": 0.017
   },
   "vs equal 12 votes": {
-   "diff": -0.09774719809804355,
-   "lo": -0.45238224870437405,
-   "hi": 0.21543879898848758,
+   "diff": -0.09774740357725831,
+   "lo": -0.4523823950936908,
+   "hi": 0.21543861169316636,
    "p_le_0": 0.688
   },
   "traditional-only vs EW traditional": {
-   "diff": -0.23930449717002056,
-   "lo": -0.8110482173446993,
-   "hi": 0.2573662414222869,
+   "diff": -0.2393046701534054,
+   "lo": -0.8110469304423461,
+   "hi": 0.2573646544263559,
    "p_le_0": 0.8385
   }
  },
