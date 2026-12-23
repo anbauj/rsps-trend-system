@@ -1,5 +1,7 @@
 # RSPS Trend System: 12 indicators, 20 assets, 3 markets
 
+> **Independent personal project.** Built on my own initiative as a student. It was not commissioned by, done for, affiliated with or endorsed by any company or organisation named here. Company data is from public sources or is synthetic.
+
 **Live dashboard (updated daily):** https://anbauj.github.io/rsps-trend-system/
 
 <!-- hero -->
