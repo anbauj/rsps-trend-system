@@ -2,6 +2,11 @@
 
 **Live dashboard (updated daily):** https://anbauj.github.io/rsps-trend-system/
 
+<!-- hero -->
+<img src="figures/equity_curves.png" alt="Growth of $1 vs benchmarks, net of costs; dotted line = start of the out-of-sample period" width="760">
+
+*Growth of $1 vs benchmarks, net of costs; dotted line = start of the out-of-sample period.*
+
 A relative-strength portfolio system (RSPS) with a multi-indicator trend filter, run on crypto, global stock indices and large US companies, then taken apart layer by layer to see what actually works.
 
 ```
