@@ -1,34 +1,34 @@
 {
- "as_of": "2026-12-21",
- "n_effective": 3.4285305310627594,
+ "as_of": "2026-12-22",
+ "n_effective": 3.428997184951735,
  "correlation": {
   "Price > SMA200": {
    "Price > SMA200": 1.0,
-   "SMA50 > SMA200": 0.676,
+   "SMA50 > SMA200": 0.677,
    "EMA21 > EMA55": 0.675,
    "MACD": 0.485,
    "Supertrend": 0.365,
    "DMI/ADX": 0.379,
    "Aroon": 0.356,
-   "Donchian 20": 0.417,
-   "Ichimoku": 0.603,
+   "Donchian 20": 0.416,
+   "Ichimoku": 0.604,
    "Parabolic SAR": 0.174,
-   "TS momentum 12-1": 0.456,
+   "TS momentum 12-1": 0.457,
    "Regression slope": 0.544
   },
   "SMA50 > SMA200": {
-   "Price > SMA200": 0.676,
+   "Price > SMA200": 0.677,
    "SMA50 > SMA200": 1.0,
    "EMA21 > EMA55": 0.424,
-   "MACD": 0.191,
+   "MACD": 0.192,
    "Supertrend": 0.105,
    "DMI/ADX": 0.109,
    "Aroon": 0.097,
-   "Donchian 20": 0.15,
-   "Ichimoku": 0.297,
+   "Donchian 20": 0.149,
+   "Ichimoku": 0.298,
    "Parabolic SAR": 0.013,
    "TS momentum 12-1": 0.57,
-   "Regression slope": 0.364
+   "Regression slope": 0.365
   },
   "EMA21 > EMA55": {
    "Price > SMA200": 0.675,
@@ -38,23 +38,23 @@
    "Supertrend": 0.468,
    "DMI/ADX": 0.463,
    "Aroon": 0.493,
-   "Donchian 20": 0.566,
+   "Donchian 20": 0.565,
    "Ichimoku": 0.811,
-   "Parabolic SAR": 0.134,
+   "Parabolic SAR": 0.133,
    "TS momentum 12-1": 0.266,
    "Regression slope": 0.769
   },
   "MACD": {
    "Price > SMA200": 0.485,
-   "SMA50 > SMA200": 0.191,
+   "SMA50 > SMA200": 0.192,
    "EMA21 > EMA55": 0.668,
    "MACD": 1.0,
-   "Supertrend": 0.702,
+   "Supertrend": 0.703,
    "DMI/ADX": 0.612,
    "Aroon": 0.739,
-   "Donchian 20": 0.764,
+   "Donchian 20": 0.763,
    "Ichimoku": 0.807,
-   "Parabolic SAR": 0.318,
+   "Parabolic SAR": 0.317,
    "TS momentum 12-1": 0.095,
    "Regression slope": 0.509
   },
@@ -62,13 +62,13 @@
    "Price > SMA200": 0.365,
    "SMA50 > SMA200": 0.105,
    "EMA21 > EMA55": 0.468,
-   "MACD": 0.702,
+   "MACD": 0.703,
    "Supertrend": 1.0,
    "DMI/ADX": 0.637,
    "Aroon": 0.688,
-   "Donchian 20": 0.677,
-   "Ichimoku": 0.614,
-   "Parabolic SAR": 0.364,
+   "Donchian 20": 0.678,
+   "Ichimoku": 0.615,
+   "Parabolic SAR": 0.363,
    "TS momentum 12-1": 0.034,
    "Regression slope": 0.34
   },
@@ -81,9 +81,9 @@
    "DMI/ADX": 1.0,
    "Aroon": 0.595,
    "Donchian 20": 0.595,
-   "Ichimoku": 0.582,
+   "Ichimoku": 0.583,
    "Parabolic SAR": 0.378,
-   "TS momentum 12-1": 0.022,
+   "TS momentum 12-1": 0.023,
    "Regression slope": 0.36
   },
   "Aroon": {
@@ -96,75 +96,75 @@
    "Aroon": 1.0,
    "Donchian 20": 0.751,
    "Ichimoku": 0.621,
-   "Parabolic SAR": 0.244,
-   "TS momentum 12-1": 0.023,
-   "Regression slope": 0.342
+   "Parabolic SAR": 0.242,
+   "TS momentum 12-1": 0.024,
+   "Regression slope": 0.343
   },
   "Donchian 20": {
-   "Price > SMA200": 0.417,
-   "SMA50 > SMA200": 0.15,
-   "EMA21 > EMA55": 0.566,
-   "MACD": 0.764,
-   "Supertrend": 0.677,
+   "Price > SMA200": 0.416,
+   "SMA50 > SMA200": 0.149,
+   "EMA21 > EMA55": 0.565,
+   "MACD": 0.763,
+   "Supertrend": 0.678,
    "DMI/ADX": 0.595,
    "Aroon": 0.751,
    "Donchian 20": 1.0,
-   "Ichimoku": 0.694,
-   "Parabolic SAR": 0.247,
-   "TS momentum 12-1": 0.059,
-   "Regression slope": 0.432
+   "Ichimoku": 0.693,
+   "Parabolic SAR": 0.246,
+   "TS momentum 12-1": 0.058,
+   "Regression slope": 0.43
   },
   "Ichimoku": {
-   "Price > SMA200": 0.603,
-   "SMA50 > SMA200": 0.297,
+   "Price > SMA200": 0.604,
+   "SMA50 > SMA200": 0.298,
    "EMA21 > EMA55": 0.811,
    "MACD": 0.807,
-   "Supertrend": 0.614,
-   "DMI/ADX": 0.582,
+   "Supertrend": 0.615,
+   "DMI/ADX": 0.583,
    "Aroon": 0.621,
-   "Donchian 20": 0.694,
+   "Donchian 20": 0.693,
    "Ichimoku": 1.0,
-   "Parabolic SAR": 0.274,
+   "Parabolic SAR": 0.273,
    "TS momentum 12-1": 0.182,
    "Regression slope": 0.676
   },
   "Parabolic SAR": {
    "Price > SMA200": 0.174,
    "SMA50 > SMA200": 0.013,
-   "EMA21 > EMA55": 0.134,
-   "MACD": 0.318,
-   "Supertrend": 0.364,
+   "EMA21 > EMA55": 0.133,
+   "MACD": 0.317,
+   "Supertrend": 0.363,
    "DMI/ADX": 0.378,
-   "Aroon": 0.244,
-   "Donchian 20": 0.247,
-   "Ichimoku": 0.274,
+   "Aroon": 0.242,
+   "Donchian 20": 0.246,
+   "Ichimoku": 0.273,
    "Parabolic SAR": 1.0,
-   "TS momentum 12-1": 0.003,
+   "TS momentum 12-1": 0.004,
    "Regression slope": 0.054
   },
   "TS momentum 12-1": {
-   "Price > SMA200": 0.456,
+   "Price > SMA200": 0.457,
    "SMA50 > SMA200": 0.57,
    "EMA21 > EMA55": 0.266,
    "MACD": 0.095,
    "Supertrend": 0.034,
-   "DMI/ADX": 0.022,
-   "Aroon": 0.023,
-   "Donchian 20": 0.059,
+   "DMI/ADX": 0.023,
+   "Aroon": 0.024,
+   "Donchian 20": 0.058,
    "Ichimoku": 0.182,
-   "Parabolic SAR": 0.003,
+   "Parabolic SAR": 0.004,
    "TS momentum 12-1": 1.0,
    "Regression slope": 0.222
   },
   "Regression slope": {
    "Price > SMA200": 0.544,
-   "SMA50 > SMA200": 0.364,
+   "SMA50 > SMA200": 0.365,
    "EMA21 > EMA55": 0.769,
    "MACD": 0.509,
    "Supertrend": 0.34,
    "DMI/ADX": 0.36,
-   "Aroon": 0.342,
-   "Donchian 20": 0.432,
+   "Aroon": 0.343,
+   "Donchian 20": 0.43,
    "Ichimoku": 0.676,
    "Parabolic SAR": 0.054,
    "TS momentum 12-1": 0.222,
@@ -177,11 +177,11 @@
   "EMA21 > EMA55": 4.4,
   "MACD": 8.6,
   "Supertrend": 8.0,
-  "DMI/ADX": 18.1,
+  "DMI/ADX": 18.0,
   "Aroon": 10.1,
   "Donchian 20": 6.2,
   "Ichimoku": 23.3,
-  "Parabolic SAR": 23.4,
+  "Parabolic SAR": 23.3,
   "TS momentum 12-1": 5.5,
   "Regression slope": 3.9
  },
@@ -309,9 +309,9 @@
   {
    "market": "index",
    "indicator": "DMI/ADX",
-   "spread": -0.1883,
-   "t": -2.8638,
-   "n_up": 563,
+   "spread": -0.1915,
+   "t": -2.9129,
+   "n_up": 562,
    "n_dn": 462
   },
   {
@@ -325,26 +325,26 @@
   {
    "market": "index",
    "indicator": "Donchian 20",
-   "spread": -0.0725,
-   "t": -1.4216,
-   "n_up": 1161,
-   "n_dn": 768
+   "spread": -0.0758,
+   "t": -1.4869,
+   "n_up": 1159,
+   "n_dn": 770
   },
   {
    "market": "index",
    "indicator": "Ichimoku",
    "spread": -0.0008,
-   "t": -0.0131,
+   "t": -0.0132,
    "n_up": 1163,
    "n_dn": 495
   },
   {
    "market": "index",
    "indicator": "Parabolic SAR",
-   "spread": -0.0525,
-   "t": -1.0241,
-   "n_up": 1130,
-   "n_dn": 799
+   "spread": -0.0545,
+   "t": -1.0636,
+   "n_up": 1129,
+   "n_dn": 800
   },
   {
    "market": "index",
@@ -365,7 +365,7 @@
   {
    "market": "index",
    "indicator": "score",
-   "spread": -0.0257,
+   "spread": -0.0258,
    "t": -0.4239,
    "n_up": 1122,
    "n_dn": 497
@@ -413,26 +413,26 @@
   {
    "market": "stock",
    "indicator": "DMI/ADX",
-   "spread": -0.1151,
-   "t": -2.6617,
-   "n_up": 1319,
+   "spread": -0.1178,
+   "t": -2.7286,
+   "n_up": 1317,
    "n_dn": 988
   },
   {
    "market": "stock",
    "indicator": "Aroon",
-   "spread": -0.0142,
-   "t": -0.4161,
+   "spread": -0.0201,
+   "t": -0.5896,
    "n_up": 2288,
    "n_dn": 1607
   },
   {
    "market": "stock",
    "indicator": "Donchian 20",
-   "spread": -0.0299,
-   "t": -0.8636,
-   "n_up": 2368,
-   "n_dn": 1532
+   "spread": -0.0323,
+   "t": -0.9354,
+   "n_up": 2360,
+   "n_dn": 1540
   },
   {
    "market": "stock",
@@ -445,10 +445,10 @@
   {
    "market": "stock",
    "indicator": "Parabolic SAR",
-   "spread": 0.0064,
-   "t": 0.1853,
-   "n_up": 2231,
-   "n_dn": 1669
+   "spread": 0.0011,
+   "t": 0.0314,
+   "n_up": 2226,
+   "n_dn": 1674
   },
   {
    "market": "stock",
@@ -469,9 +469,9 @@
   {
    "market": "stock",
    "indicator": "score",
-   "spread": -0.0605,
-   "t": -1.5227,
-   "n_up": 2284,
+   "spread": -0.0625,
+   "t": -1.5729,
+   "n_up": 2282,
    "n_dn": 1039
   },
   {
@@ -517,26 +517,26 @@
   {
    "market": "all",
    "indicator": "DMI/ADX",
-   "spread": -0.1166,
-   "t": -3.2519,
-   "n_up": 1975,
+   "spread": -0.1193,
+   "t": -3.3302,
+   "n_up": 1972,
    "n_dn": 1490
   },
   {
    "market": "all",
    "indicator": "Aroon",
-   "spread": -0.0108,
-   "t": -0.3821,
+   "spread": -0.0146,
+   "t": -0.52,
    "n_up": 3558,
    "n_dn": 2425
   },
   {
    "market": "all",
    "indicator": "Donchian 20",
-   "spread": -0.0377,
-   "t": -1.3241,
-   "n_up": 3647,
-   "n_dn": 2345
+   "spread": -0.0403,
+   "t": -1.4178,
+   "n_up": 3637,
+   "n_dn": 2355
   },
   {
    "market": "all",
@@ -549,10 +549,10 @@
   {
    "market": "all",
    "indicator": "Parabolic SAR",
-   "spread": -0.0048,
-   "t": -0.1679,
-   "n_up": 3451,
-   "n_dn": 2541
+   "spread": -0.0088,
+   "t": -0.3121,
+   "n_up": 3445,
+   "n_dn": 2547
   },
   {
    "market": "all",
@@ -573,9 +573,9 @@
   {
    "market": "all",
    "indicator": "score",
-   "spread": -0.0355,
-   "t": -1.0801,
-   "n_up": 3516,
+   "spread": -0.0368,
+   "t": -1.1193,
+   "n_up": 3514,
    "n_dn": 1573
   }
  ],
@@ -696,7 +696,7 @@
    "market": "index",
    "indicator": "SMA50 > SMA200",
    "spread": -0.0174,
-   "t": -0.3636,
+   "t": -0.3637,
    "n_up": 1609,
    "n_dn": 618
   },
@@ -736,7 +736,7 @@
    "market": "index",
    "indicator": "Aroon",
    "spread": 0.0601,
-   "t": 1.2328,
+   "t": 1.2329,
    "n_up": 1311,
    "n_dn": 916
   },
@@ -800,7 +800,7 @@
    "market": "stock",
    "indicator": "SMA50 > SMA200",
    "spread": -0.0364,
-   "t": -1.0614,
+   "t": -1.0613,
    "n_up": 3246,
    "n_dn": 1254
   },
@@ -831,26 +831,26 @@
   {
    "market": "stock",
    "indicator": "DMI/ADX",
-   "spread": -0.003,
-   "t": -0.0652,
-   "n_up": 1655,
-   "n_dn": 1056
+   "spread": -0.0042,
+   "t": -0.0929,
+   "n_up": 1656,
+   "n_dn": 1057
   },
   {
    "market": "stock",
    "indicator": "Aroon",
-   "spread": -0.0038,
-   "t": -0.1142,
-   "n_up": 2673,
-   "n_dn": 1827
+   "spread": -0.0042,
+   "t": -0.126,
+   "n_up": 2672,
+   "n_dn": 1828
   },
   {
    "market": "stock",
    "indicator": "Donchian 20",
-   "spread": -0.0014,
-   "t": -0.0408,
-   "n_up": 2728,
-   "n_dn": 1772
+   "spread": -0.0026,
+   "t": -0.077,
+   "n_up": 2724,
+   "n_dn": 1776
   },
   {
    "market": "stock",
@@ -863,8 +863,8 @@
   {
    "market": "stock",
    "indicator": "Parabolic SAR",
-   "spread": 0.007,
-   "t": 0.2129,
+   "spread": 0.0067,
+   "t": 0.2031,
    "n_up": 2554,
    "n_dn": 1946
   },
@@ -887,10 +887,10 @@
   {
    "market": "stock",
    "indicator": "score",
-   "spread": -0.0341,
-   "t": -0.8858,
-   "n_up": 2629,
-   "n_dn": 1212
+   "spread": -0.0343,
+   "t": -0.8891,
+   "n_up": 2628,
+   "n_dn": 1211
   },
   {
    "market": "all",
@@ -935,26 +935,26 @@
   {
    "market": "all",
    "indicator": "DMI/ADX",
-   "spread": 0.0887,
-   "t": 2.8468,
-   "n_up": 3143,
-   "n_dn": 2490
+   "spread": 0.0881,
+   "t": 2.8269,
+   "n_up": 3144,
+   "n_dn": 2491
   },
   {
    "market": "all",
    "indicator": "Aroon",
-   "spread": 0.0635,
-   "t": 2.6323,
-   "n_up": 5080,
-   "n_dn": 3846
+   "spread": 0.0633,
+   "t": 2.624,
+   "n_up": 5079,
+   "n_dn": 3847
   },
   {
    "market": "all",
    "indicator": "Donchian 20",
-   "spread": 0.0559,
-   "t": 2.2963,
-   "n_up": 5235,
-   "n_dn": 3694
+   "spread": 0.0553,
+   "t": 2.2709,
+   "n_up": 5231,
+   "n_dn": 3698
   },
   {
    "market": "all",
@@ -967,8 +967,8 @@
   {
    "market": "all",
    "indicator": "Parabolic SAR",
-   "spread": 0.0421,
-   "t": 1.76,
+   "spread": 0.042,
+   "t": 1.7534,
    "n_up": 4925,
    "n_dn": 4007
   },
@@ -992,9 +992,9 @@
    "market": "all",
    "indicator": "score",
    "spread": 0.0722,
-   "t": 2.6642,
-   "n_up": 4857,
-   "n_dn": 2740
+   "t": 2.6623,
+   "n_up": 4856,
+   "n_dn": 2739
   }
  ],
  "buckets_post": [
@@ -1071,45 +1071,45 @@
   {
    "market": "stock",
    "bucket": "\u2264 -0.6",
-   "mean_z": 0.1054,
-   "se": 0.0487,
-   "n": 586
+   "mean_z": 0.1093,
+   "se": 0.0486,
+   "n": 587
   },
   {
    "market": "stock",
    "bucket": "-0.6 to -0.2",
-   "mean_z": 0.0956,
-   "se": 0.0444,
-   "n": 626
+   "mean_z": 0.0923,
+   "se": 0.0446,
+   "n": 624
   },
   {
    "market": "stock",
    "bucket": "-0.2 to 0.2",
-   "mean_z": 0.0381,
-   "se": 0.044,
-   "n": 659
+   "mean_z": 0.0377,
+   "se": 0.0439,
+   "n": 661
   },
   {
    "market": "stock",
    "bucket": "0.2 to 0.6",
-   "mean_z": 0.0397,
-   "se": 0.038,
-   "n": 702
+   "mean_z": 0.0402,
+   "se": 0.0379,
+   "n": 704
   },
   {
    "market": "stock",
    "bucket": "\u2265 0.6",
-   "mean_z": 0.0759,
+   "mean_z": 0.0758,
    "se": 0.0237,
-   "n": 1927
+   "n": 1924
   }
  ],
  "share_daily_schedule": {
-  "BTC": 0.956463496316142,
-  "ETH": 0.9390390390390391,
-  "SOL": 0.9166326113608501,
-  "BNB": 0.9390390390390391,
-  "XRP": 0.9390390390390391,
+  "BTC": 0.9564732142857143,
+  "ETH": 0.9390573401380967,
+  "SOL": 0.9166666666666666,
+  "BNB": 0.9390573401380967,
+  "XRP": 0.9390573401380967,
   "SPX": 0.0,
   "NDX": 0.0,
   "NIFTY": 0.0,
@@ -1149,11 +1149,11 @@
   "JPM": "weekly"
  },
  "current_vol": {
-  "BTC": 0.495,
-  "ETH": 0.619,
-  "SOL": 0.642,
-  "BNB": 0.491,
-  "XRP": 0.647,
+  "BTC": 0.5,
+  "ETH": 0.62,
+  "SOL": 0.643,
+  "BNB": 0.493,
+  "XRP": 0.648,
   "SPX": 0.158,
   "NDX": 0.244,
   "NIFTY": 0.179,
@@ -1181,10 +1181,10 @@
    "Aroon": -1.0,
    "Donchian 20": -1.0,
    "Ichimoku": -1.0,
-   "Parabolic SAR": -1.0,
+   "Parabolic SAR": 1.0,
    "TS momentum 12-1": -1.0,
    "Regression slope": -1.0,
-   "SCORE": -1.0
+   "SCORE": -0.833
   },
   "ETH": {
    "Price > SMA200": -1.0,
@@ -1211,10 +1211,10 @@
    "Aroon": -1.0,
    "Donchian 20": -1.0,
    "Ichimoku": -1.0,
-   "Parabolic SAR": -1.0,
+   "Parabolic SAR": 1.0,
    "TS momentum 12-1": -1.0,
    "Regression slope": -1.0,
-   "SCORE": -1.0
+   "SCORE": -0.833
   },
   "BNB": {
    "Price > SMA200": -1.0,
@@ -1226,10 +1226,10 @@
    "Aroon": -1.0,
    "Donchian 20": -1.0,
    "Ichimoku": -1.0,
-   "Parabolic SAR": -1.0,
+   "Parabolic SAR": 1.0,
    "TS momentum 12-1": -1.0,
    "Regression slope": -1.0,
-   "SCORE": -1.0
+   "SCORE": -0.833
   },
   "XRP": {
    "Price > SMA200": -1.0,
